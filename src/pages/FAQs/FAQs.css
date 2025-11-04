@@ -1,0 +1,131 @@
+.faq-page {
+  padding: 6rem 10%;
+  background: linear-gradient(135deg, #e0ecff 0%, #f5f9ff 100%);
+  color: #111827;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.faq-page h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 2.5rem;
+  letter-spacing: 0.5px;
+  position: relative;
+}
+
+.faq-page h1::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  margin: 0.8rem auto 0;
+  border-radius: 4px;
+}
+
+.faq-item {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  margin: 1.2rem auto;
+  padding: 1.4rem 1.8rem;
+  text-align: left;
+  cursor: pointer;
+  max-width: 850px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.15);
+  border-color: rgba(37, 99, 235, 0.4);
+}
+
+.faq-question {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #111827;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: color 0.3s ease;
+}
+
+.faq-question svg {
+  transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-question {
+  color: #2563eb;
+}
+
+.faq-item.active .faq-question svg {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  font-size: 0.98rem;
+  color: #4b5563;
+  margin-top: 0.8rem;
+  line-height: 1.6;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 0.8rem;
+  display: none;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+.faq-item.active {
+  border-color: #2563eb;
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.25);
+  background: rgba(255, 255, 255, 0.9);
+}
+/* Variant B visual tweaks */
+.faq-variant-b {
+  background-color: #f9fafb;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.faq-question-alt {
+  background-color: #eef4ff;
+  border-left: 4px solid #2563eb;
+  color: #1e3a8a;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.faq-question-alt:hover {
+  background-color: #e0ebff;
+}
+
+.faq-answer-alt {
+  background-color: #f8fbff;
+  border-left: 3px solid #93c5fd;
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+}
+
+
+@media (max-width: 768px) {
+  .faq-page {
+    padding: 3rem 6%;
+  }
+
+  .faq-page h1 {
+    font-size: 1.8rem;
+  }
+
+  .faq-item {
+    padding: 1rem 1.2rem;
+  }
+}

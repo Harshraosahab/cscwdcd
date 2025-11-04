@@ -1,0 +1,89 @@
+.privacy-page {
+  padding: 6rem 12%;
+  background-color: #f9fafb;
+  color: #111827;
+  font-family: "Inter", sans-serif;
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+
+.privacy-page h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  text-align: center;
+  color: #0b0f19;
+  margin-bottom: 1rem;
+}
+
+.privacy-intro {
+  text-align: center;
+  color: #4b5563;
+  font-size: 1.05rem;
+  max-width: 750px;
+  margin: 0 auto 3rem;
+}
+
+/* Privacy Section Box */
+.privacy-section {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 6px 18px rgba(0, 102, 255, 0.05);
+  transition: all 0.35s ease;
+}
+
+/* Hover effect stays */
+.privacy-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 102, 255, 0.15);
+  border-color: #0066ff;
+}
+
+/* Section heading */
+.privacy-section h2 {
+  color: #0066ff;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #0066ff;
+  padding-left: 0.6rem;
+  font-weight: 600;
+}
+
+/* Text content */
+.privacy-section p,
+.privacy-section ul {
+  color: #374151;
+  font-size: 1rem;
+}
+
+.privacy-section ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
+
+.privacy-section ul li {
+  margin-bottom: 0.6rem;
+  transition: color 0.3s ease;
+}
+
+/* Hover for list items */
+.privacy-section ul li:hover {
+  color: #0066ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .privacy-page {
+    padding: 3.5rem 7%;
+  }
+
+  .privacy-page h1 {
+    font-size: 1.9rem;
+  }
+
+  .privacy-section {
+    padding: 1.8rem;
+  }
+}

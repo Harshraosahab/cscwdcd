@@ -1,0 +1,144 @@
+/* ===== NAVBAR (Light Blue Theme) ===== */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #f0f6ff; /* consistent light theme */
+  border-bottom: 1px solid #dbeafe;
+  color: #0f172a;
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.8rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===== Logo ===== */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.logo-text {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #1e3a8a; /* deep blue for brand text */
+}
+
+/* ===== Navigation Links ===== */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #1e293b;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #1d4ed8; /* bright blue underline */
+  transition: width 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #1d4ed8;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* ===== Mobile Menu Icon ===== */
+.menu-icon {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.bar {
+  width: 24px;
+  height: 4px;
+  background: #1e293b;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.menu-icon.open .bar:nth-child(1) {
+  transform: rotate(45deg) translateY(7px);
+}
+
+.menu-icon.open .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-icon.open .bar:nth-child(3) {
+  transform: rotate(-45deg) translateY(-7px);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .menu-icon {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #f0f6ff;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid #dbeafe;
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+  }
+
+  .nav-links.active {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+/* ===== Global Body ===== */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background-color: #f0f6ff; /* match all sections */
+  color: #0f172a;
+  padding-top: 70px;
+}

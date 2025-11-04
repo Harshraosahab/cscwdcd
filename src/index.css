@@ -1,0 +1,62 @@
+@import "./styles/globals.css";
+
+body {
+  font-family: var(--font-family-base);
+  background-color: var(--color-bg); /* clean light gray */
+  color: var(--color-secondary);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* Text selection color */
+::selection {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-primary);
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-primary-dark);
+}
+
+::-webkit-scrollbar-track {
+  background: #f8f9fa;
+}
+
+/* Links hover clean effect */
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+}
+
+/* Buttons – subtle hover lift but no animation */
+button {
+  background-color: var(--color-primary);
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-radius: var(--radius-sm);
+  font-weight: var(--font-weight-semibold);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--color-primary-dark);
+  transform: translateY(-2px);
+}

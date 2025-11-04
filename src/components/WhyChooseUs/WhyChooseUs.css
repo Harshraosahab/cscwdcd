@@ -1,0 +1,104 @@
+/* ===== WHY CHOOSE US SECTION (Light Blue Theme) ===== */
+
+.why-section {
+  background-color: #f0f6ff; /* unified light blue background */
+  padding: 5rem 8%;
+  text-align: center;
+  width: 100%;
+}
+
+.why-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e3a8a; /* deep blue heading */
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.why-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: #1d4ed8; /* medium blue accent line */
+  margin: 0.8rem auto 0;
+  border-radius: 3px;
+}
+
+/* ===== Grid Layout ===== */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== Cards ===== */
+.why-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(29, 78, 216, 0.05);
+  padding: 2rem 1.8rem;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.why-card:hover {
+  transform: translateY(-6px);
+  border-color: #1d4ed8;
+  box-shadow: 0 8px 20px rgba(29, 78, 216, 0.15);
+}
+
+/* ===== Icons ===== */
+.why-icon {
+  font-size: 2.4rem;
+  color: #1d4ed8;
+  margin-bottom: 1rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.why-card:hover .why-icon {
+  color: #1e40af;
+  transform: scale(1.1);
+}
+
+/* ===== Headings ===== */
+.why-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 0.6rem;
+  transition: color 0.3s ease;
+}
+
+.why-card:hover h3 {
+  color: #1d4ed8;
+}
+
+/* ===== Text ===== */
+.why-card p {
+  color: #475569;
+  font-size: 1rem;
+  line-height: 1.6;
+  transition: color 0.3s ease;
+}
+
+.why-card:hover p {
+  color: #334155;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .why-section {
+    padding: 3.5rem 5%;
+  }
+
+  .why-title {
+    font-size: 1.75rem;
+  }
+
+  .why-card {
+    padding: 1.8rem 1.4rem;
+  }
+}
